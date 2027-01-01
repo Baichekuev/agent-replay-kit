@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "input": {
+    "ticket_id": "T-42"
+  },
+  "calls": [
+    {
+      "name": "get_ticket",
+      "arguments": {
+        "id": "T-42"
+      },
+      "response": {
+        "account_id": "ACME",
+        "subject": "Invoice discrepancy"
+      }
+    },
+    {
+      "name": "get_account",
+      "arguments": {
+        "id": "ACME"
+      },
+      "response": {
+        "plan": "enterprise"
+      }
+    }
+  ],
+  "output": {
+    "queue": "priority-billing",
+    "ticket_id": "T-42"
+  }
+}
